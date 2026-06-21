@@ -1,0 +1,15 @@
+# Core dependencies for the credit default classification project.
+numpy>=1.20
+pandas>=1.2
+matplotlib>=3.3
+scikit-learn>=0.24
+jupyter>=1.0
+
+# --- Optional ---------------------------------------------------------------
+# The notebook detects these at runtime and falls back to scikit-learn
+# equivalents if they are missing, so it always runs. Install for the full
+# experience (faster/stronger boosting, SMOTE, SHAP explanations).
+# xgboost>=1.5
+# lightgbm>=3.3
+# imbalanced-learn>=0.9   # SMOTE
+# shap>=0.41              # SHAP interpretability

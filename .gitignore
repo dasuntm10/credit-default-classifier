@@ -1,0 +1,19 @@
+# Raw data — download locally, don't commit
+data/*.csv
+data/*.xls
+data/*.xlsx
+data/*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
